@@ -1,0 +1,15 @@
+{
+  "name": "Órdenes de Café",
+  "short_name": "Café POS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://i.imgur.com/fWXzqUo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

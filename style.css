@@ -1,0 +1,145 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: #fff;
+  background-size: cover;
+  background-position: center;
+  backdrop-filter: blur(2px);
+}
+
+.contenedor {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.5);
+  min-height: 100vh;
+}
+
+.productos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  flex: 1;
+}
+
+.producto {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 2px solid transparent;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  width: 150px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.producto img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.producto:hover,
+.producto.seleccionado {
+  border-color: #ffcc00;
+  box-shadow: 0 0 10px #ffcc00;
+  transform: scale(1.05);
+}
+
+.producto h3 {
+  margin: 10px 0 5px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.producto p {
+  margin: 0;
+  font-size: 14px;
+  color: #ddd;
+}
+
+.resumen {
+  background-color: rgba(0, 0, 0, 0.7);
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  margin-top: 20px;
+}
+
+.resumen h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#resumenLista {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 10px;
+}
+
+#resumenLista li {
+  margin-bottom: 5px;
+  cursor: pointer;
+}
+
+button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background-color: #ffcc00;
+  color: #000;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+  background-color: #ffe066;
+  transform: scale(1.03);
+}
+
+/* Modal */
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 10;
+  left: 0; 
+  top: 0;
+  width: 100%; 
+  height: 100%;
+  background-color: rgba(0,0,0,0.6);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-contenido {
+  background-color: #222;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.modal button {
+  margin: 5px 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .resumen {
+    width: 90%;
+  }
+}
